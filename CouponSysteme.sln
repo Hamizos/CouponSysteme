@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CouponSysteme", "CouponSysteme\CouponSysteme.csproj", "{510444D3-3A14-4DF4-8887-EF0943F69E37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CouponSysteme.Client", "CouponSysteme.Client\CouponSysteme.Client.csproj", "{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{510444D3-3A14-4DF4-8887-EF0943F69E37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{510444D3-3A14-4DF4-8887-EF0943F69E37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{510444D3-3A14-4DF4-8887-EF0943F69E37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{510444D3-3A14-4DF4-8887-EF0943F69E37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {28611F7F-6EA1-43A3-8414-E6D28E1DA5F4}
+	EndGlobalSection
+EndGlobal

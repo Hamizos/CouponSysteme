@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\Desktop\\CouponSysteme\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}|CouponSysteme.Client\\CouponSysteme.Client.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme.client\\protos\\discountservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}|CouponSysteme.Client\\CouponSysteme.Client.csproj|solutionrelative:couponsysteme.client\\protos\\discountservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}|CouponSysteme.Client\\CouponSysteme.Client.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}|CouponSysteme.Client\\CouponSysteme.Client.csproj|solutionrelative:couponsysteme.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\data\\discountcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\data\\discountcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\data\\discountdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\data\\discountdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\grpc\\discountgrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\grpc\\discountgrpcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\protos\\discountservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\protos\\discountservice.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\services\\discountcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\services\\discountcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\services\\greeterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}|CouponSysteme.Client\\CouponSysteme.Client.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme.client\\couponsysteme.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7DC37B4F-A020-43A2-9778-17A6CAA4A42D}|CouponSysteme.Client\\CouponSysteme.Client.csproj|solutionrelative:couponsysteme.client\\couponsysteme.client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|c:\\users\\dell\\desktop\\couponsysteme\\couponsysteme\\couponsysteme.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{510444D3-3A14-4DF4-8887-EF0943F69E37}|CouponSysteme\\CouponSysteme.csproj|solutionrelative:couponsysteme\\couponsysteme.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DiscountGrpcService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Grpc\\DiscountGrpcService.cs",
+              "RelativeDocumentMoniker": "CouponSysteme\\Grpc\\DiscountGrpcService.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Grpc\\DiscountGrpcService.cs",
+              "RelativeToolTip": "CouponSysteme\\Grpc\\DiscountGrpcService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:12:34.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\Program.cs",
+              "RelativeDocumentMoniker": "CouponSysteme.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\Program.cs",
+              "RelativeToolTip": "CouponSysteme.Client\\Program.cs",
+              "ViewState": "AQIAAHkAAAAAAAAAAAAAAAoAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:28:57.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DiscountService.proto",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Protos\\DiscountService.proto",
+              "RelativeDocumentMoniker": "CouponSysteme\\Protos\\DiscountService.proto",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Protos\\DiscountService.proto",
+              "RelativeToolTip": "CouponSysteme\\Protos\\DiscountService.proto",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-11-19T09:01:13.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DiscountDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Data\\DiscountDbContext.cs",
+              "RelativeDocumentMoniker": "CouponSysteme\\Data\\DiscountDbContext.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Data\\DiscountDbContext.cs",
+              "RelativeToolTip": "CouponSysteme\\Data\\DiscountDbContext.cs",
+              "ViewState": "AQIAAAsAAADAzMzMzMwuwBQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:06:59.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DiscountCode.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Data\\DiscountCode.cs",
+              "RelativeDocumentMoniker": "CouponSysteme\\Data\\DiscountCode.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Data\\DiscountCode.cs",
+              "RelativeToolTip": "CouponSysteme\\Data\\DiscountCode.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAwPQQAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:06:00.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DiscountService.proto",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\Protos\\DiscountService.proto",
+              "RelativeDocumentMoniker": "CouponSysteme.Client\\Protos\\DiscountService.proto",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\Protos\\DiscountService.proto",
+              "RelativeToolTip": "CouponSysteme.Client\\Protos\\DiscountService.proto",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2025-11-19T13:19:47.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DiscountCodeService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Services\\DiscountCodeService.cs",
+              "RelativeDocumentMoniker": "CouponSysteme\\Services\\DiscountCodeService.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Services\\DiscountCodeService.cs",
+              "RelativeToolTip": "CouponSysteme\\Services\\DiscountCodeService.cs",
+              "ViewState": "AQIAAGMAAAAA6f///38UwHAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:10:16.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Program.cs",
+              "RelativeDocumentMoniker": "CouponSysteme\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Program.cs",
+              "RelativeToolTip": "CouponSysteme\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:37:10.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GreeterService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Services\\GreeterService.cs",
+              "RelativeDocumentMoniker": "CouponSysteme\\Services\\GreeterService.cs",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\Services\\GreeterService.cs",
+              "RelativeToolTip": "CouponSysteme\\Services\\GreeterService.cs",
+              "ViewState": "AQIAAAMAAABAX2ZmZmb0vwsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:05:29.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CouponSysteme",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\CouponSysteme.csproj",
+              "RelativeDocumentMoniker": "CouponSysteme\\CouponSysteme.csproj",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme\\CouponSysteme.csproj",
+              "RelativeToolTip": "CouponSysteme\\CouponSysteme.csproj",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAgwBoAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T09:07:15.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CouponSysteme.Client",
+              "DocumentMoniker": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\CouponSysteme.Client.csproj",
+              "RelativeDocumentMoniker": "CouponSysteme.Client\\CouponSysteme.Client.csproj",
+              "ToolTip": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\CouponSysteme.Client.csproj",
+              "RelativeToolTip": "CouponSysteme.Client\\CouponSysteme.Client.csproj",
+              "ViewState": "AQIAAAAAAABAMjMzMzMbwBwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T11:38:28.912Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

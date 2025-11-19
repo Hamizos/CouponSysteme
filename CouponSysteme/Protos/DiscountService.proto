@@ -1,0 +1,34 @@
+﻿
+        syntax = "proto3";
+
+        option csharp_namespace = "DiscountServer";
+
+        
+        service DiscountService {
+          
+          rpc GenerateCodes (GenerateRequest) returns (GenerateResponse);
+  
+          
+          rpc UseCode (UseCodeRequest) returns (UseCodeResponse);
+        }
+
+        
+        message GenerateRequest {
+          uint32 count = 1; 
+          uint32 length = 2;
+        }
+
+        // Réponse de Génération (Result: bool)
+        message GenerateResponse {
+          bool result = 1; 
+        }
+
+        // Requête d'Utilisation (Code: string)
+        message UseCodeRequest {
+          string code = 1; 
+        }
+
+        // Réponse d'Utilisation (Result: byte)
+        message UseCodeResponse {
+          uint32 result = 1; // 0: Succès, 1: Inconnu, 2: Déjà utilisé
+        }

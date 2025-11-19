@@ -1,0 +1,2 @@
+obj\Debug\net8.0\Protos/DiscountService.cs \
+obj\Debug\net8.0\Protos/DiscountServiceGrpc.cs: Protos/DiscountService.proto

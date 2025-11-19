@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "NyqsIoSCTy0GlpYH2KHSzWSPlL4kf48HzAEGMYy/7bTVEce5n3ATjzvCdQr9Uw/gf88ApmQyo5pccQ9f6ZvujA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dell\\Desktop\\CouponSysteme\\CouponSysteme.Client\\CouponSysteme.Client.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dell\\.nuget\\packages\\google.protobuf\\3.33.1\\google.protobuf.3.33.1.nupkg.sha512",
+    "C:\\Users\\dell\\.nuget\\packages\\grpc.core.api\\2.71.0\\grpc.core.api.2.71.0.nupkg.sha512",
+    "C:\\Users\\dell\\.nuget\\packages\\grpc.net.client\\2.71.0\\grpc.net.client.2.71.0.nupkg.sha512",
+    "C:\\Users\\dell\\.nuget\\packages\\grpc.net.common\\2.71.0\\grpc.net.common.2.71.0.nupkg.sha512",
+    "C:\\Users\\dell\\.nuget\\packages\\grpc.tools\\2.76.0\\grpc.tools.2.76.0.nupkg.sha512",
+    "C:\\Users\\dell\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\6.0.0\\microsoft.extensions.logging.abstractions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
